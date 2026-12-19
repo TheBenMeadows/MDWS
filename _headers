@@ -1,3 +1,6 @@
 /.well-known/nostr.json
     Content-Type: application/json
     Access-Control-Allow-Origin: *
+
+/bimi.svg
+    Cache-Control: public, max-age=86400
